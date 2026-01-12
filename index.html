@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        header > nav {
+            background-color: rgb(12, 150, 104);
+            /* padding: 10px; */
+            border-radius: 10px;
+        }
+        header nav ul > li{
+            list-style-type: none;
+            background-color: rgb(6, 85, 58);
+            padding: 5px;
+            border-radius: 5px;
+            display: inline-block;
+            margin: 10px;
+        }
+        header nav ul li > a {
+            text-decoration-line: none;
+            color: aliceblue;
+        }
+        @media (min-width: 768px){
+            header {
+                float: left;
+                width: 30%;
+            }
+            header nav ul li{
+                display: block;
+            }
+        }
+        @media (min-width: 640){
+            /* navbar mendatar */
+            header nav ul li > a{
+                display: inline-block;
+
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li>
+                    <a href="#">Home</a>
+                </li>
+                <li>
+                    <a href="#">Galery</a>
+                </li>
+                <li>
+                    <a href="#">About</a>
+                </li>
+                <li>
+                    <a href="#">Contact us</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+</body>
+</html>
