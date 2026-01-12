@@ -1,0 +1,48 @@
+
+header > nav {
+    background-color: rgb(12, 150, 104);
+    /* padding: 1px 0px; */
+    border-radius: 10px;
+}
+header nav ul{
+    /* margin: 10px; */
+}
+header nav ul > li{
+    list-style-type: none;
+    background-color: rgb(6, 85, 58);
+    padding: 5px;
+    border-radius: 5px;
+    display: inline-block;
+    margin: 10px;
+}
+header nav ul li > a {
+    text-decoration-line: none;
+    color: aliceblue;
+    padding: 5px 10px;
+}
+@media (min-width: 768px){
+    header {
+        float: left;
+        width: 30%;
+    }
+    header nav{
+        padding: 5px 0px;
+        padding-right: 50px;
+    }
+    header nav ul li{
+        display: block;
+        text-align: center;
+    }
+    header nav ul li > a {
+        /* padding: ; */
+        /* padding-left: 1%; */
+        /* text-align: center; */
+
+    }
+}
+@media (min-width: 640){
+    /* navbar mendatar */
+    header nav ul li > a{
+        display: inline-block
+    }
+}
